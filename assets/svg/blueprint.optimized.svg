@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="rgba(255,255,255,.03)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+        fill="rgba(255,255,255,.55)" font-family="system-ui, sans-serif" font-size="28">
+    Indsæt din SVG i assets/svg/blueprint.original.svg
+  </text>
+</svg>
